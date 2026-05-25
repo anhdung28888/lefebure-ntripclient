@@ -1,0 +1,44 @@
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.exe.config
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.exe
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.pdb
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.xml
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\obj\Release\ResolveAssemblyReference.cache
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.MainForm.resources
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.Resources.resources
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.NTRIPDialog.resources
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.SerialDialog.resources
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.vbproj.GenerateResource.Cache
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.exe
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.xml
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.pdb
+C:\My Dropbox\Software\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.OptionsDialog.resources
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.exe.config
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.exe
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.xml
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.pdb
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.exe
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.pdb
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.xml
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\ResolveAssemblyReference.cache
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.OptionsDialog.resources
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.MainForm.resources
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.Resources.resources
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.NTRIPDialog.resources
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.SerialDialog.resources
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\GenerateResource.read.1.tlog
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\GenerateResource.write.1.tlog
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\ResGen.read.1.tlog
+C:\My Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\ResGen.write.1.tlog
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.exe.config
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.exe
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.xml
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.pdb
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.exe
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.pdb
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\bin\Release\NTRIPClient.xml
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.OptionsDialog.resources
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.MainForm.resources
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.Resources.resources
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.NTRIPDialog.resources
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.SerialDialog.resources
+C:\Dropbox\Software\VBdotnet\NTRIPClient\NTRIPClient\obj\Release\NTRIPClient.vbproj.GenerateResource.Cache
